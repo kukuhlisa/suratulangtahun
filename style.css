@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ec8cb1, #fd74ad);
+    min-height: 100vh;
+    margin: 0;
+    padding: 40px;
+}
+
+#form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    display: inline-block;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #f89fd3;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #d1298b;
+}
+
+.marquee {
+    margin-top: 30px;
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.marquee span {
+    display: inline-block;
+    white-space: nowrap;
+    animation: jalan 10s linear infinite;
+    font-size: 18px;
+    color: #f890d0;
+}
+
+@keyframes jalan {
+    from {
+        transform: translateX(100%);
+    }
+    to {
+        transform: translateX(-100%);
+    }
+}
+
+#teks {
+    margin-top: 40px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #fff;
+}

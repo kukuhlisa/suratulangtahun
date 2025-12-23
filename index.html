@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>surat</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="form">
+    <h2>Ini Surat Ulang Tahun Untuk Kamu Ya</h2>
+    <input type="text" id="nama" placeholder="Nama kamu">
+    <br><br>
+    <button onclick="mulai()">Lanjutkan</button>
+</div>
+
+<div class="marquee" id="marqueeBox" style="display:none;">
+    <span id="marqueeText"></span>
+</div>
+
+<div id="teks" style="display:none;"></div>
+
+<script>
+let i = 0;
+let pesan = [];
+
+function mulai() {
+    const nama = document.getElementById("nama").value;
+
+    if (nama === "") {
+        alert("Nama tidak boleh kosong");
+        return;
+    }
+
+    document.getElementById("form").style.display = "none";
+    document.getElementById("marqueeBox").style.display = "block";
+    document.getElementById("teks").style.display = "block";
+
+    pesan = [
+        `aku harap kamu selalu sehat yaa ${nama} ??`,
+        `semoga kamu panjang umur dan bahagia selalu`,
+        `walaupun aku gabisa dateng langsung`,
+        `tapi ku buat surat ini untuk kamu yaa`,
+        `nanti next time kalau ada waktu`,
+        `aku bakal langsung main ke tempatmu okaaay`,
+        `intinya wish you all the best`,
+        `doa terbaik untukmuuu`,
+        
+    ];
+
+    document.getElementById("marqueeText").innerText =
+        `Halo ${nama}, Selamat Ulang Tahun`;
+
+    setInterval(() => {
+        document.getElementById("teks").innerText = pesan[i];
+        i = (i + 1) % pesan.length;
+    }, 4000);
+}
+</script>
+
+</body>
+</html>
